@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-23T08:37:01.232Z",
+  "collectedAt": "2026-11-30T09:29:05.150Z",
   "repo": "514006234/dsh-weekly-check",
   "windowDays": 14,
   "stars": 1,
@@ -24,7 +24,7 @@
   "tokenPresent": true,
   "tokenHint": "已提供（长度 377）",
   "prev": {
-    "asOf": "2026-11-16",
+    "asOf": "2026-11-23",
     "views": null,
     "clones": null,
     "stars": 1

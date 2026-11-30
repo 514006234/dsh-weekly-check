@@ -1,13 +1,13 @@
-# DSH 插件周榜 · 2026-11-23
+# DSH 插件周榜 · 2026-11-30
 
 > 只做一件事：把"这周 DSH 生态里什么值得装、免费模型还能不能用"讲成人话。**所有星数来自 GitHub 实时接口**，中文说明为人工核实后的策展，不做机翻。
 
 ## 一、本期要点
 
-- 收录插件 31 个，合计 514,250 ★；前三名：OpenDesign 设计工作台（109.1k★）、Archify 架构图（98.9k★）、OpenViking 上下文库（42.6k★）。
-- 本期涨星：Archify 架构图 +1967★、DSHDesktop +1609★、OpenDesign 设计工作台 +1249★。
-- 免费模型可用性：**1/10 可用**，限流 9 个；可用模型首字延迟中位 1.42s。
-- 待审新面孔：Ebony-Vinyl/dsh-our-free-model（84.4k★，2026-11-23）、ccch1mneyyy/dsh-Go（30.4k★，2026-11-23）、walkinglabs/learn-harness-engineering（25.9k★，2026-11-21）。
+- 收录插件 31 个，合计 522,373 ★；前三名：OpenDesign 设计工作台（110.3k★）、Archify 架构图（101.6k★）、OpenViking 上下文库（43.0k★）。
+- 本期涨星：Archify 架构图 +2699★、OpenDesign 设计工作台 +1229★、treg 工具路由器 +1173★。
+- 免费模型可用性：**0/10 可用**，限流 10 个。
+- 待审新面孔：Ebony-Vinyl/dsh-our-free-model（91.1k★，2026-11-30）、ccch1mneyyy/dsh-Go（34.9k★，2026-11-30）、walkinglabs/learn-harness-engineering（26.5k★，2026-11-24）。
 
 ## 二、DSH 生态项目榜
 
@@ -17,56 +17,56 @@
 
 | ⭐ | 插件 | 中文说明 | 分类 | 形态 | 较上期 | 最近更新 | 许可 |
 |---:|---|---|---|---|---:|---|---|
-| 109.1k | **OpenDesign 设计工作台**<br>`nexu-io/open-design` | 生成网页/PPT/图片/视频并导出，**不是 DSH 插件**，是它反过来管理 DSH 运行时 | 设计交付 | 外部 | +1249 | 2026-11-23 | Apache-2.0 |
-| 98.9k | **Archify 架构图**<br>`tt-a1i/archify` | 从代码库生成可验证的架构/流程/时序图，自带 HTML 导出 | 文档图 | Skill | +1967 | 2026-11-23 | Apache-2.0 |
-| 42.6k | **OpenViking 上下文库**<br>`volcengine/OpenViking` | 把记忆/知识/RAG/Skill 统一进 `viking://` 虚拟文件系统；**AGPL 且是独立部署**，不适合只想加记忆的人 | 记忆 | 外部 | +345 | 2026-11-23 | AGPL-3.0 |
-| 36.7k | **DSH Desktop（社区桌面端）**<br>`anywhere-labs/dsh-desktop` | 把整个 Harness 打进安装包，**无需 Node 环境**；个人项目非官方 | 桌面端 | 外部 | +542 | 2026-11-23 | MIT |
-| 26.8k | **Distilly 技能提炼**<br>`titanwings/distilly` | 把「别人怎么想」蒸馏成可复用 Skills（原 colleague-skill） | 技能 | 外部 | +194 | 2026-10-13 | MIT |
-| 25.5k | **DSH 插件精选列表**<br>`awesome-dsh-plugin/awesome-dsh-plugin` | 社区维护的插件清单，找插件的入口 | 榜单 | 外部 | +638 | 2026-11-22 | CC0-1.0 |
-| 20.9k | **DSHDesktop**<br>`dataelement/dsh-desktop` | 又一个社区桌面版 | 桌面端 | 外部 | +1609 | 2026-11-23 | MIT |
-| 20.7k | **Voyager 提示词管理**<br>`voyager-crew/voyager` | 浏览器扩展，可在 DSH 网页里复用提示词；**不是 DSH bundle** | 提示词 | 外部 | +61 | 2026-11-23 | GPL-3.0 |
-| 14.0k | **EverOS 记忆层**<br>`EverMind-AI/EverOS` | 本地优先、Markdown 原生、用户自持的跨 Agent 记忆层 | 记忆 | 外部 | +53 | 2026-11-23 | Apache-2.0 |
-| 13.3k | **dsh-market 插件市场**<br>`dsh-market/dsh-market` | DSH 界面内的插件市场：浏览/搜索/一键安装 | 插件市场 | 原生bundle | +707 | 2026-11-22 | MIT |
-| 12.5k | **MemOS 记忆操作系统**<br>`MemTensor/MemOS` | 面向 LLM/Agent 的自进化记忆系统，带混合检索 | 记忆 | 外部 | +71 | 2026-11-23 | Apache-2.0 |
-| 10.7k | **BrowserSkill 浏览器技能**<br>`Tencent/BrowserSkill` | 让 Agent 用你**已登录的真实浏览器**干活，CLI+扩展 | 浏览器 | Skill | +218 | 2026-11-21 | MIT |
-| 10.6k | **dsh-web 全家桶**<br>`zhu1090093659/dsh-web` | 任务看板/Git图谱/右侧面板/移动端/皮肤等聚合分发 | 工作台 | 原生bundle | +160 | 2026-11-22 | Apache-2.0 |
-| 8.8k | **treg 工具路由器**<br>`superdesigndev/treg` | 「Agent 工具界的 OpenRouter」，统一调度工具调用 | 多Agent | 原生bundle | +639 | 2026-11-23 | NOASSERTION |
-| 8.1k | **dsh-TUI 终端版**<br>`ccch1mneyyy/dsh-TUI` | 官方公众号收录的 TUI：鲸鱼顶栏/流式思考/上下文进度+TPS | 终端 | 原生bundle | +364 | 2026-11-23 | MIT |
-| 7.5k | **iPolloWork 企业工作台**<br>`Devin-AXIS/iPolloWork` | 本地优先的多引擎 Agent 工作台 | 工作台 | 外部 | +56 | 2026-11-23 | NOASSERTION |
-| 7.4k | **余额小鲸鱼**<br>`MeteorNOX/DeepSeek-Balance-Whale-Widget` | 右下角动画小鲸鱼盯余额，可拖拽吸附 | 娱乐 | 原生bundle | +177 | 2026-10-11 | MIT |
-| 7.0k | **dsh-routing-suite 智能路由**<br>`yjh051108/dsh-routing-suite` | 按任务把请求路由到不同模型/提供商 | 模型路由 | 原生bundle | -2 | 2026-09-18 | MIT |
-| 6.7k | **loopx 长任务控制面**<br>`loopx-project/loopx` | 带持久状态内核，维持长任务与团队持续推进 | 多Agent | 外部 | +61 | 2026-11-23 | Apache-2.0 |
-| 6.4k | **Ouroboros 自进化 Agent OS**<br>`Q00/ouroboros` | 访谈门控 + 分阶段评测 + 预算约束的长任务闭环 | 多Agent | 原生bundle | +15 | 2026-11-23 | MIT |
-| 5.3k | **better-sidebar 侧边栏底座**<br>`omdsh-dev/DSH-better-sidebar` | 侧边栏变 IDE：文件树/终端/Git/子代理，且开放给三方扩展 | 工作台 | 原生bundle | +106 | 2026-11-21 | MIT |
-| 5.1k | **ModLens 视觉识图**<br>`liustack/modlens` | 纯文本模型**直接看图**：粘贴图片返回 OCR/布局/语义证据 | 视觉识图 | 原生bundle | +70 | 2026-11-15 | MIT |
-| 4.4k | **petdex 宠物画廊**<br>`crafter-station/petdex` | 界面里养动画宠物（Codex/Claude/DSH 通用） | 娱乐 | 原生bundle | +9 | 2026-11-22 | MIT |
-| 3.7k | **anchored-standard 两阶段预设**<br>`xiaobright/dsh-anchored-standard` | 先最小对齐启动、再放开全套标准工具的 preset | 预设 | 原生bundle | -5 | 2026-10-21 | NOASSERTION |
+| 110.3k | **OpenDesign 设计工作台**<br>`nexu-io/open-design` | 生成网页/PPT/图片/视频并导出，**不是 DSH 插件**，是它反过来管理 DSH 运行时 | 设计交付 | 外部 | +1229 | 2026-11-30 | Apache-2.0 |
+| 101.6k | **Archify 架构图**<br>`tt-a1i/archify` | 从代码库生成可验证的架构/流程/时序图，自带 HTML 导出 | 文档图 | Skill | +2699 | 2026-11-30 | Apache-2.0 |
+| 43.0k | **OpenViking 上下文库**<br>`volcengine/OpenViking` | 把记忆/知识/RAG/Skill 统一进 `viking://` 虚拟文件系统；**AGPL 且是独立部署**，不适合只想加记忆的人 | 记忆 | 外部 | +416 | 2026-11-30 | AGPL-3.0 |
+| 37.1k | **DSH Desktop（社区桌面端）**<br>`anywhere-labs/dsh-desktop` | 把整个 Harness 打进安装包，**无需 Node 环境**；个人项目非官方 | 桌面端 | 外部 | +422 | 2026-11-30 | MIT |
+| 26.9k | **Distilly 技能提炼**<br>`titanwings/distilly` | 把「别人怎么想」蒸馏成可复用 Skills（原 colleague-skill） | 技能 | 外部 | +157 | 2026-10-13 | MIT |
+| 25.9k | **DSH 插件精选列表**<br>`awesome-dsh-plugin/awesome-dsh-plugin` | 社区维护的插件清单，找插件的入口 | 榜单 | 外部 | +438 | 2026-11-29 | CC0-1.0 |
+| 20.9k | **DSHDesktop**<br>`dataelement/dsh-desktop` | 又一个社区桌面版 | 桌面端 | 外部 | -11 | 2026-11-28 | MIT |
+| 20.8k | **Voyager 提示词管理**<br>`voyager-crew/voyager` | 浏览器扩展，可在 DSH 网页里复用提示词；**不是 DSH bundle** | 提示词 | 外部 | +75 | 2026-11-27 | GPL-3.0 |
+| 14.0k | **EverOS 记忆层**<br>`EverMind-AI/EverOS` | 本地优先、Markdown 原生、用户自持的跨 Agent 记忆层 | 记忆 | 外部 | +57 | 2026-11-30 | Apache-2.0 |
+| 13.8k | **dsh-market 插件市场**<br>`dsh-market/dsh-market` | DSH 界面内的插件市场：浏览/搜索/一键安装 | 插件市场 | 原生bundle | +555 | 2026-11-29 | MIT |
+| 12.5k | **MemOS 记忆操作系统**<br>`MemTensor/MemOS` | 面向 LLM/Agent 的自进化记忆系统，带混合检索 | 记忆 | 外部 | +56 | 2026-11-27 | Apache-2.0 |
+| 10.8k | **BrowserSkill 浏览器技能**<br>`Tencent/BrowserSkill` | 让 Agent 用你**已登录的真实浏览器**干活，CLI+扩展 | 浏览器 | Skill | +149 | 2026-11-30 | MIT |
+| 10.7k | **dsh-web 全家桶**<br>`zhu1090093659/dsh-web` | 任务看板/Git图谱/右侧面板/移动端/皮肤等聚合分发 | 工作台 | 原生bundle | +89 | 2026-11-30 | Apache-2.0 |
+| 9.9k | **treg 工具路由器**<br>`superdesigndev/treg` | 「Agent 工具界的 OpenRouter」，统一调度工具调用 | 多Agent | 原生bundle | +1173 | 2026-11-30 | NOASSERTION |
+| 8.5k | **dsh-TUI 终端版**<br>`ccch1mneyyy/dsh-TUI` | 官方公众号收录的 TUI：鲸鱼顶栏/流式思考/上下文进度+TPS | 终端 | 原生bundle | +318 | 2026-11-30 | MIT |
+| 7.6k | **iPolloWork 企业工作台**<br>`Devin-AXIS/iPolloWork` | 本地优先的多引擎 Agent 工作台 | 工作台 | 外部 | +24 | 2026-11-29 | NOASSERTION |
+| 7.5k | **余额小鲸鱼**<br>`MeteorNOX/DeepSeek-Balance-Whale-Widget` | 右下角动画小鲸鱼盯余额，可拖拽吸附 | 娱乐 | 原生bundle | +75 | 2026-10-11 | MIT |
+| 7.0k | **dsh-routing-suite 智能路由**<br>`yjh051108/dsh-routing-suite` | 按任务把请求路由到不同模型/提供商 | 模型路由 | 原生bundle | +2 | 2026-09-18 | MIT |
+| 6.8k | **loopx 长任务控制面**<br>`loopx-project/loopx` | 带持久状态内核，维持长任务与团队持续推进 | 多Agent | 外部 | +34 | 2026-11-30 | Apache-2.0 |
+| 6.4k | **Ouroboros 自进化 Agent OS**<br>`Q00/ouroboros` | 访谈门控 + 分阶段评测 + 预算约束的长任务闭环 | 多Agent | 原生bundle | +8 | 2026-11-30 | MIT |
+| 5.4k | **better-sidebar 侧边栏底座**<br>`omdsh-dev/DSH-better-sidebar` | 侧边栏变 IDE：文件树/终端/Git/子代理，且开放给三方扩展 | 工作台 | 原生bundle | +89 | 2026-11-29 | MIT |
+| 5.1k | **ModLens 视觉识图**<br>`liustack/modlens` | 纯文本模型**直接看图**：粘贴图片返回 OCR/布局/语义证据 | 视觉识图 | 原生bundle | +58 | 2026-11-25 | MIT |
+| 4.4k | **petdex 宠物画廊**<br>`crafter-station/petdex` | 界面里养动画宠物（Codex/Claude/DSH 通用） | 娱乐 | 原生bundle | +10 | 2026-11-27 | MIT |
+| 3.7k | **anchored-standard 两阶段预设**<br>`xiaobright/dsh-anchored-standard` | 先最小对齐启动、再放开全套标准工具的 preset | 预设 | 原生bundle | -7 | 2026-10-21 | NOASSERTION |
 | 790≈ | **Our Free Model 免费模型**<br>`zouyuxuan122/dsh-our-free-model` | 免登录免 Key 用 11 个免费模型（MiMo/Nemotron/Space Bunny 等）；**本机已装并调优** | 免费模型 | 原生bundle | 0 | 2026-10-03 | MIT |
-| 439 | **玻璃透明主题**<br>`WYH66666666/DSH-Transparent-UI-Plugin` | 全界面磨砂玻璃主题，模糊度/磨砂度可调 | 主题皮肤 | 原生bundle | 0 | 2026-08-22 | AGPL-3.0 |
-| 322 | **插件升级 Skill**<br>`oh-my-dsh/dsh-plugin-upgrade-skill` | 让已装插件跟着 DSH 版本升级（升级顾问） | 维护 | Skill | 0 | 2026-11-05 | MIT |
+| 438 | **玻璃透明主题**<br>`WYH66666666/DSH-Transparent-UI-Plugin` | 全界面磨砂玻璃主题，模糊度/磨砂度可调 | 主题皮肤 | 原生bundle | -1 | 2026-08-22 | AGPL-3.0 |
+| 326 | **插件升级 Skill**<br>`oh-my-dsh/dsh-plugin-upgrade-skill` | 让已装插件跟着 DSH 版本升级（升级顾问） | 维护 | Skill | +4 | 2026-11-05 | MIT |
 | 104 | **Web 界面插件市场**<br>`Sanqi-normal/dsh-webui-market-plugin` | 在 Web GUI 里浏览目录、一键装卸到 profile | 插件市场 | 原生bundle | 0 | 2026-08-22 | MIT |
-| 42 | **dsh-plugin-memory（记忆）**<br>`LittleBlackTong/dsh-plugin-memory` | 两层 markdown 记忆；**本机实测不推荐**：默认库在 `~/.memory` 且每 60 秒起一次 git 提交 | 记忆 | 原生bundle | +4 | 2026-11-17 | MIT |
-| 6 | **dsh-memory 双层记忆**<br>`jipika/dsh-memory` | **本机已装的首选记忆**：全局+项目层 markdown、零外网零 Key 零定时器、审计日志、CSRF 护栏 | 记忆 | 原生bundle | +1 | 2026-11-20 | MIT |
+| 46 | **dsh-plugin-memory（记忆）**<br>`LittleBlackTong/dsh-plugin-memory` | 两层 markdown 记忆；**本机实测不推荐**：默认库在 `~/.memory` 且每 60 秒起一次 git 提交 | 记忆 | 原生bundle | +4 | 2026-11-24 | MIT |
+| 7 | **dsh-memory 双层记忆**<br>`jipika/dsh-memory` | **本机已装的首选记忆**：全局+项目层 markdown、零外网零 Key 零定时器、审计日志、CSRF 护栏 | 记忆 | 原生bundle | +1 | 2026-11-20 | MIT |
 | 1 | **DeepSeek 用量看板**<br>`AzureHalcyon/dsh-deepseek-usage` | 余额/今日用量/缓存命中/热力图，三个只读接口；**本机已装** | 用量 | 原生bundle | 0 | 2026-08-22 | GPL-2.0 |
 
 > ≈ 表示该行星数取自上期快照（本次实时接口未取到）。
 
 ## 三、免费模型可用性（真跑一次补全）
 
-共 10 个免费模型：**可用 1**，限流 9，地区墙 0，已下线 0，上游波动 0。
+共 10 个免费模型：**可用 0**，限流 10，地区墙 0，已下线 0，上游波动 0。
 
 | 状态 | 模型 | 线路 | 首字延迟 | 总耗时 | 结果 |
 |---|---|---|---|---|---|
-| ⚠️ 限流 | `mimo-v2.6-flash-free` | chat | — | 0.0s | Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode  |
-| ⚠️ 限流 | `deepseek-v4.1-flash-free` | chat | — | 0.0s | Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode  |
-| ⚠️ 限流 | `iceman-free` | chat | — | 0.0s | Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode  |
-| ⚠️ 限流 | `beam-free` | chat | — | 0.0s | Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode  |
-| ⚠️ 限流 | `flint-40b-free` | chat | — | 0.0s | Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode  |
-| ⚠️ 限流 | `nemotron-3.5-super-vl-free` | chat | — | 0.0s | Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode  |
-| ⚠️ 限流 | `jev-1.13-free` | chat | — | 0.0s | Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode  |
-| ⚠️ 限流 | `nemotron-3.5-lightning-free` | chat | — | 0.0s | Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode  |
-| ✅ 可用 | `hy4-flash-free` | chat | 1.42s | 1.8s | "[仅思考 257 字]" |
-| ⚠️ 限流 | `tidepool-alpha-free` | chat | — | 0.0s | Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode  |
+| ⚠️ 限流 | `mimo-v2.6-flash-free` | chat | — | 0.1s | Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode  |
+| ⚠️ 限流 | `deepseek-v4.1-flash-free` | chat | — | 0.1s | Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode  |
+| ⚠️ 限流 | `iceman-free` | chat | — | 0.1s | Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode  |
+| ⚠️ 限流 | `beam-free` | chat | — | 0.1s | Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode  |
+| ⚠️ 限流 | `flint-40b-free` | chat | — | 0.1s | Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode  |
+| ⚠️ 限流 | `nemotron-3.5-super-vl-free` | chat | — | 0.1s | Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode  |
+| ⚠️ 限流 | `jev-1.13-free` | chat | — | 0.1s | Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode  |
+| ⚠️ 限流 | `nemotron-3.5-lightning-free` | chat | — | 0.1s | Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode  |
+| ⚠️ 限流 | `hy4-flash-free` | chat | — | 0.1s | Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode  |
+| ⚠️ 限流 | `seaglass-alpha-free` | chat | — | 0.1s | Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode  |
 
 > 「上游波动」= 供应商临时过载/超时（已自动重试）；「已下线」= 接口明确返回模型或端点不可用。二者对使用者的含义不同，故分开列。
 
@@ -74,12 +74,12 @@
 
 | ⭐ | 仓库 | 最近更新 | 英文简介（原样） |
 |---:|---|---|---|
-| 84.4k | `Ebony-Vinyl/dsh-our-free-model` | 2026-11-23 | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugi |
-| 30.4k | `ccch1mneyyy/dsh-Go` | 2026-11-23 | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
-| 25.9k | `walkinglabs/learn-harness-engineering` | 2026-11-21 | Harness engineering beginner tutorial, from 0 to 1 |
-| 15.5k | `nexu-io/openmotion` | 2026-11-23 | The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand |
-| 11.8k | `kingcharleslzy-ai/dsh-purge` | 2026-11-18 | dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。 |
-| 8.7k | `Fei2411/DS-Bot` | 2026-11-23 | A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats. |
+| 91.1k | `Ebony-Vinyl/dsh-our-free-model` | 2026-11-30 | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugi |
+| 34.9k | `ccch1mneyyy/dsh-Go` | 2026-11-30 | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
+| 26.5k | `walkinglabs/learn-harness-engineering` | 2026-11-24 | Harness engineering beginner tutorial, from 0 to 1 |
+| 17.7k | `nexu-io/openmotion` | 2026-11-30 | The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand |
+| 13.9k | `kingcharleslzy-ai/dsh-purge` | 2026-11-29 | dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。 |
+| 9.4k | `Fei-Craft/DS-Bot` | 2026-11-30 | A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats. |
 
 > 这些是 `topic:dsh-plugin` 里星数较高但尚未人工核实的新项目，核实后会进入正式榜。
 
@@ -119,4 +119,4 @@
 另有一份付费报告《DSH 插件选型与风险报告》的**公开预览**（分档结论 + 公开数据全在）：<https://514006234.github.io/dsh-weekly-check/report-preview/>
 榜单排序永远按真实星数，赞助位会明确标注「赞助」，不卖榜一。
 
-<sub>生成时间 2026-11-23T08:37:01.255Z｜数据源 tools/rank-plugins.mjs + tools/survey-free-models.mjs + tools/traffic.mjs</sub>
+<sub>生成时间 2026-11-30T09:29:05.166Z｜数据源 tools/rank-plugins.mjs + tools/survey-free-models.mjs + tools/traffic.mjs</sub>

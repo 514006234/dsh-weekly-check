@@ -1,147 +1,147 @@
 {
   "nexu-io/open-design": {
-    "stars": 109061,
-    "pushed": "2026-11-23",
+    "stars": 110290,
+    "pushed": "2026-11-30",
     "license": "Apache-2.0",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "tt-a1i/archify": {
-    "stars": 98906,
-    "pushed": "2026-11-23",
+    "stars": 101605,
+    "pushed": "2026-11-30",
     "license": "Apache-2.0",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "volcengine/openviking": {
-    "stars": 42634,
-    "pushed": "2026-11-23",
+    "stars": 43050,
+    "pushed": "2026-11-30",
     "license": "AGPL-3.0",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "anywhere-labs/dsh-desktop": {
-    "stars": 36658,
-    "pushed": "2026-11-23",
+    "stars": 37080,
+    "pushed": "2026-11-30",
     "license": "MIT",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "titanwings/distilly": {
-    "stars": 26792,
+    "stars": 26949,
     "pushed": "2026-10-13",
     "license": "MIT",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "awesome-dsh-plugin/awesome-dsh-plugin": {
-    "stars": 25471,
-    "pushed": "2026-11-22",
+    "stars": 25909,
+    "pushed": "2026-11-29",
     "license": "CC0-1.0",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "dataelement/dsh-desktop": {
-    "stars": 20866,
-    "pushed": "2026-11-23",
+    "stars": 20855,
+    "pushed": "2026-11-28",
     "license": "MIT",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "voyager-crew/voyager": {
-    "stars": 20701,
-    "pushed": "2026-11-23",
+    "stars": 20776,
+    "pushed": "2026-11-27",
     "license": "GPL-3.0",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "evermind-ai/everos": {
-    "stars": 13975,
-    "pushed": "2026-11-23",
+    "stars": 14032,
+    "pushed": "2026-11-30",
     "license": "Apache-2.0",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "dsh-market/dsh-market": {
-    "stars": 13282,
-    "pushed": "2026-11-22",
+    "stars": 13837,
+    "pushed": "2026-11-29",
     "license": "MIT",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "memtensor/memos": {
-    "stars": 12485,
-    "pushed": "2026-11-23",
+    "stars": 12541,
+    "pushed": "2026-11-27",
     "license": "Apache-2.0",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "tencent/browserskill": {
-    "stars": 10666,
-    "pushed": "2026-11-21",
+    "stars": 10815,
+    "pushed": "2026-11-30",
     "license": "MIT",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "zhu1090093659/dsh-web": {
-    "stars": 10600,
-    "pushed": "2026-11-22",
+    "stars": 10689,
+    "pushed": "2026-11-30",
     "license": "Apache-2.0",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "superdesigndev/treg": {
-    "stars": 8759,
-    "pushed": "2026-11-23",
+    "stars": 9932,
+    "pushed": "2026-11-30",
     "license": "NOASSERTION",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "ccch1mneyyy/dsh-tui": {
-    "stars": 8134,
-    "pushed": "2026-11-23",
+    "stars": 8452,
+    "pushed": "2026-11-30",
     "license": "MIT",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "devin-axis/ipollowork": {
-    "stars": 7527,
-    "pushed": "2026-11-23",
+    "stars": 7551,
+    "pushed": "2026-11-29",
     "license": "NOASSERTION",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "meteornox/deepseek-balance-whale-widget": {
-    "stars": 7431,
+    "stars": 7506,
     "pushed": "2026-10-11",
     "license": "MIT",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "yjh051108/dsh-routing-suite": {
-    "stars": 7026,
+    "stars": 7028,
     "pushed": "2026-09-18",
     "license": "MIT",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "loopx-project/loopx": {
-    "stars": 6748,
-    "pushed": "2026-11-23",
+    "stars": 6782,
+    "pushed": "2026-11-30",
     "license": "Apache-2.0",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "q00/ouroboros": {
-    "stars": 6386,
-    "pushed": "2026-11-23",
+    "stars": 6394,
+    "pushed": "2026-11-30",
     "license": "MIT",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "omdsh-dev/dsh-better-sidebar": {
-    "stars": 5292,
-    "pushed": "2026-11-21",
+    "stars": 5381,
+    "pushed": "2026-11-29",
     "license": "MIT",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "liustack/modlens": {
-    "stars": 5060,
-    "pushed": "2026-11-15",
+    "stars": 5118,
+    "pushed": "2026-11-25",
     "license": "MIT",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "crafter-station/petdex": {
-    "stars": 4376,
-    "pushed": "2026-11-22",
+    "stars": 4386,
+    "pushed": "2026-11-27",
     "license": "MIT",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "xiaobright/dsh-anchored-standard": {
-    "stars": 3710,
+    "stars": 3703,
     "pushed": "2026-10-21",
     "license": "NOASSERTION",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "zouyuxuan122/dsh-our-free-model": {
     "stars": 790,
@@ -150,43 +150,43 @@
     "asOf": "2026-10-04"
   },
   "wyh66666666/dsh-transparent-ui-plugin": {
-    "stars": 439,
+    "stars": 438,
     "pushed": "2026-08-22",
     "license": "AGPL-3.0",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "oh-my-dsh/dsh-plugin-upgrade-skill": {
-    "stars": 322,
+    "stars": 326,
     "pushed": "2026-11-05",
     "license": "MIT",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "sanqi-normal/dsh-webui-market-plugin": {
     "stars": 104,
     "pushed": "2026-08-22",
     "license": "MIT",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "littleblacktong/dsh-plugin-memory": {
-    "stars": 42,
-    "pushed": "2026-11-17",
+    "stars": 46,
+    "pushed": "2026-11-24",
     "license": "MIT",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "jipika/dsh-memory": {
-    "stars": 6,
+    "stars": 7,
     "pushed": "2026-11-20",
     "license": "MIT",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "azurehalcyon/dsh-deepseek-usage": {
     "stars": 1,
     "pushed": "2026-08-22",
     "license": "GPL-2.0",
-    "asOf": "2026-11-23"
+    "asOf": "2026-11-30"
   },
   "_meta": {
-    "updatedAt": "2026-11-23T08:36:58.689Z",
+    "updatedAt": "2026-11-30T09:29:03.749Z",
     "liveCount": 31,
     "token": "yes"
   }
